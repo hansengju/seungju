@@ -184,6 +184,19 @@
             "timeout": 120
           }
         ]
+      },
+      {
+        "matcher": "Edit|Write|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": [
+              "C:\\Users\\hanse\\.claude\\hooks\\action_cards.py"
+            ],
+            "timeout": 5
+          }
+        ]
       }
     ]
   },
